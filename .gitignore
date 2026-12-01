@@ -1,0 +1,4 @@
+src/
+calamares/
+pkg/
+*.pkg.tar.zst
