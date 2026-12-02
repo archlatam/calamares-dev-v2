@@ -2,9 +2,9 @@
 # Contributor: Philip Müller <philm[at]manjaro[dog]org>
 
 pkgname=calamares-dev-v2
-pkgver=3.4.3.r20.ga210cd61f
+pkgver=3.4.3.r21.gd89c6212c
 # pkgrel 1: sin parches. Los cambios están en la rama calamares-dev-v2
-#           (Codeberg), fijada en a210cd61f:
+#           (Codeberg), fijada en d89c6212c:
 #           - nvidiadrivers: drivers legacy 470xx (Kepler), nvidia-580xx-settings,
 #             logging de pacman/DKMS/mkinitcpio y nvidia-prime opcional
 #           - netinstall: corregir selección de grupos al revisitar la página
@@ -13,9 +13,11 @@ pkgver=3.4.3.r20.ga210cd61f
 #           - configuración del ISO (branding corelinux, scripts, images, files,
 #             settings y .conf de los módulos) instalada en /etc/calamares
 #           - branding: iconos y slides, URLs de soporte y screenshots de GRUB
+#           - netinstall: sin linux-lts/alacritty/ghostty/okulavander; grupo NVIDIA con descripción
+#           - pacstrap: +imagemagick, -kvantum/-kvantum-qt5
 # Historial previo (calamares-core): hasta pkgrel 13 con parches.
 pkgrel=1
-_commit=a210cd61f75fedf77ef0272ba003571da90f0a84
+_commit=d89c6212c877720815c8748107588b6982e14f0d
 pkgdesc='Distribution-independent installer framework'
 arch=('i686' 'x86_64')
 url="https://codeberg.org/m4teo/calamares"

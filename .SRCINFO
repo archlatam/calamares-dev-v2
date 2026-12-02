@@ -1,6 +1,6 @@
 pkgbase = calamares-dev-v2
 	pkgdesc = Distribution-independent installer framework
-	pkgver = 3.4.3.r20.ga210cd61f
+	pkgver = 3.4.3.r21.gd89c6212c
 	pkgrel = 1
 	url = https://codeberg.org/m4teo/calamares
 	arch = i686
@@ -46,7 +46,7 @@ pkgbase = calamares-dev-v2
 	conflicts = calamares-dev
 	conflicts = calamares-core
 	replaces = calamares-dev
-	source = git+https://codeberg.org/m4teo/calamares.git#commit=a210cd61f75fedf77ef0272ba003571da90f0a84
+	source = git+https://codeberg.org/m4teo/calamares.git#commit=d89c6212c877720815c8748107588b6982e14f0d
 	source = calamares.desktop
 	source = calamares_polkit
 	source = 49-nopasswd-calamares.rules
