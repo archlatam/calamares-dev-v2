@@ -22,9 +22,8 @@ pkgdesc='Distribution-independent installer framework'
 arch=('i686' 'x86_64')
 url="https://codeberg.org/m4teo/calamares"
 license=('GPL-3.0-or-later')
-conflicts=('calamares' 'calamares-eo' 'calamares-dev' 'calamares-core')
-provides=('calamares' 'calamares-dev')
-replaces=('calamares-dev')
+conflicts=('calamares')
+provides=('calamares')
 depends=(
   kconfig
   kcoreaddons

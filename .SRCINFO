@@ -40,12 +40,7 @@ pkgbase = calamares-dev-v2
 	depends = gptfdisk
 	depends = rsync
 	provides = calamares
-	provides = calamares-dev
 	conflicts = calamares
-	conflicts = calamares-eo
-	conflicts = calamares-dev
-	conflicts = calamares-core
-	replaces = calamares-dev
 	source = git+https://codeberg.org/m4teo/calamares.git#commit=d89c6212c877720815c8748107588b6982e14f0d
 	source = calamares.desktop
 	source = calamares_polkit
