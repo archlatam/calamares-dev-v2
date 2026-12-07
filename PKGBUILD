@@ -2,11 +2,16 @@
 # Contributor: Philip Müller <philm[at]manjaro[dog]org>
 
 pkgname=calamares-dev-v2
-pkgver=3.4.3.r21.gd89c6212c
+pkgver=3.4.3.r23.g646e043e4
 # pkgrel 1: sin parches. Los cambios están en la rama calamares-dev-v2
-#           (Codeberg), fijada en d89c6212c:
-#           - nvidiadrivers: drivers legacy 470xx (Kepler), nvidia-580xx-settings,
-#             logging de pacman/DKMS/mkinitcpio y nvidia-prime opcional
+#           (Codeberg), fijada en 646e043e4:
+#           - nvidiadrivers: detección por código de arquitectura (sysfs/lspci),
+#             nvidia-open / nvidia-open-lts precompilados cuando aplica,
+#             regenerateInitramfs desactivado (initcpio regenera al final)
+#           - bootloader y grubcfg: module_blacklist=nouveau en la cmdline
+#           - initcpiocfg: hook plymouth justo después de base udev (o systemd)
+#           - plymouthcfg y grubcfg: detección de plymouth por /usr/bin/plymouth
+#           - pacstrap: linux-lts y linux-lts-headers
 #           - netinstall: corregir selección de grupos al revisitar la página
 #           - partition: alinear el final de la partición automática a 4K
 #           - postcfg: logging de comandos y sin Snapper para @home
@@ -17,7 +22,7 @@ pkgver=3.4.3.r21.gd89c6212c
 #           - pacstrap: +imagemagick, -kvantum/-kvantum-qt5
 # Historial previo (calamares-core): hasta pkgrel 13 con parches.
 pkgrel=1
-_commit=d89c6212c877720815c8748107588b6982e14f0d
+_commit=646e043e4c9a82669650e573bcf20f212b4eb3c1
 pkgdesc='Distribution-independent installer framework'
 arch=('i686' 'x86_64')
 url="https://codeberg.org/m4teo/calamares"
